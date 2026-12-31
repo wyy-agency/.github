@@ -1,6 +1,6 @@
 # Community files
 
-The guides in this repository apply to every public project of [wyy agency](https://github.com/agentfreela) that does not have its own.
+The guides in this repository apply to every public project of [wyy agency](https://github.com/wyy-agency) that does not have its own.
 
 - [Getting help](SUPPORT.md)
 - [How to contribute](CONTRIBUTING.md)
