@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://github.com/agentfreela/.github/blob/main/SECURITY.md
+    about: Write to us in private instead of opening an issue
+  - name: Work with us
+    url: https://wyy.com.br/en/
+    about: Tell us about your own project
